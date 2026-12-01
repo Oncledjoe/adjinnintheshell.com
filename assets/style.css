@@ -1,0 +1,65 @@
+/* A Djinn In The Shell — noir de salle d'interrogatoire, néon rouge, machine à écrire.
+   Polices hébergées ici même : aucune requête vers un service tiers. */
+@font-face{font-family:"Courier Prime";font-weight:400;font-display:swap;src:url(polices/courier-prime-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Courier Prime";font-weight:700;font-display:swap;src:url(polices/courier-prime-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(polices/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:300;font-display:swap;src:url(polices/ibm-plex-mono-latin-300-normal.woff2) format("woff2")}
+
+:root{--fond:#0a0a0b;--encre:#e9e5da;--creme:#f4ece0;--pale:#b9b3a6;--neon:#ff4747}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:dark}
+body{margin:0;background:var(--fond);color:var(--encre);font:300 16px/1.6 "IBM Plex Mono",ui-monospace,monospace;overflow-x:clip}
+a{color:var(--encre)}a:hover{color:#ff6b6b}
+a:focus-visible,button:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+.col{max-width:1120px;margin:0 auto;padding:0 24px}
+.etroit{max-width:680px;margin:0 auto}
+
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px}
+header .studio{display:flex;align-items:center;gap:14px;text-decoration:none}
+header img{width:44px;height:44px;object-fit:contain}
+.nom{font:500 20px "Cormorant Garamond",Georgia,serif;letter-spacing:.18em}
+.nom small{font-size:15px}
+.langue{margin-left:auto;font-size:14px;letter-spacing:.1em}
+.langue a{text-decoration:none;padding:10px 6px}
+.langue [aria-current]{color:var(--neon)}
+
+.titre{text-align:center;padding:40px 0 36px}
+h1{margin:0;font:700 clamp(30px,6.4vw,76px)/1.1 "Courier Prime","Courier New",monospace;letter-spacing:.1em;color:var(--creme);text-shadow:0 0 22px rgba(255,40,40,.35);text-wrap:balance}
+h1 .r{color:var(--neon);text-shadow:0 0 18px var(--neon)}
+.sous-titre{margin:10px 0 0;font:400 18px "Courier Prime",monospace;color:var(--pale);letter-spacing:.05em}
+.accroche{margin:22px auto 0;max-width:620px;font:400 20px/1.6 "Courier Prime",monospace}
+
+.video{max-width:960px;margin:0 auto;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,71,71,.35),0 20px 60px rgba(0,0,0,.6)}
+.video video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+
+.jouer{max-width:960px;margin:40px auto 0;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.bouton{flex:1 1 260px;min-height:64px;padding:14px 20px;border:1px solid rgba(233,229,218,.55);border-radius:6px;display:flex;flex-direction:column;justify-content:center;text-decoration:none}
+.bouton .petit{font-size:12px;letter-spacing:.14em;color:var(--pale)}
+.bouton .grand{font:700 22px "Courier Prime",monospace}
+.bouton.plein{background:var(--encre);color:var(--fond);border-color:var(--encre)}
+.bouton.plein .petit{color:#3a3832}
+.bouton.bientot{opacity:.55;cursor:default;border-style:dashed}
+
+.texte{margin-top:64px;font-size:17px;line-height:1.75;color:#d6d1c5}
+.texte p{margin:0 0 18px}
+.repere{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:center}
+.repere div{padding:16px 8px;border-top:1px solid rgba(255,71,71,.5)}
+.repere b{display:block;font:700 26px "Courier Prime",monospace;color:var(--creme)}
+.repere span{font-size:13px;color:var(--pale)}
+
+footer{margin-top:56px;padding-top:36px;padding-bottom:44px;border-top:1px solid rgba(233,229,218,.12);display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;font-size:14px;color:var(--pale)}
+footer .studio{display:flex;align-items:center;gap:12px}
+footer img{width:32px;height:32px;object-fit:contain;opacity:.8}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+
+/* pages de texte (confidentialité, mentions légales) */
+.doc{padding-top:24px}
+.doc h1{font-size:clamp(26px,4vw,40px);text-align:left;text-shadow:none;letter-spacing:.04em}
+.doc h2{font:700 20px "Courier Prime",monospace;color:var(--creme);margin:40px 0 10px}
+.doc p,.doc li{color:#d6d1c5;line-height:1.75}
+.doc .maj{color:var(--pale);font-size:14px}
+
+@media (max-width:600px){
+  .repere{grid-template-columns:minmax(0,1fr)}
+  .accroche{font-size:18px}
+}
